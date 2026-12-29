@@ -1,6 +1,6 @@
 import scrapy
 
-
+#du faculty list
 class DuFactSpider(scrapy.Spider):
     name = "du_fact"
     allowed_domains = ["darshan.ac.in"]
